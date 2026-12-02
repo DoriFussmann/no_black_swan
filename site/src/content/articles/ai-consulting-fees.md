@@ -73,7 +73,7 @@ faqs:
 
 ## The Short Answer
 
-AI consulting fees follow four structures: **hourly or daily rates** (pay for time), **fixed project fees** (one price for a defined build), **monthly retainers or flat monthly fees** (a set recurring cost), and **outcome-based pricing** (a base fee plus a share of a result). Published 2026 rate guides put hourly rates from $75 to more than $1,000. Some providers charge per stage: No Black Swan, for example, charges a fixed fee for discovery, then a flat monthly fee. Compare what each structure rewards, not just the rate.
+[AI consulting](/articles/ai-consulting/) fees follow four structures: **hourly or daily rates** (pay for time), **fixed project fees** (one price for a defined build), **monthly retainers or flat monthly fees** (a set recurring cost), and **outcome-based pricing** (a base fee plus a share of a result). Published 2026 rate guides put hourly rates from $75 to more than $1,000. Some providers charge per stage: No Black Swan, for example, charges a fixed fee for discovery, then a flat monthly fee. Compare what each structure rewards, not just the rate.
 
 ## The Fee Model Tells You What Your Provider Is Rewarded For
 
