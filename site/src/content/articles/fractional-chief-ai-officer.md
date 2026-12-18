@@ -29,6 +29,8 @@ internalLinks:
     anchor: "Forward Deployed Engineer: What It Means in Plain Terms"
   - slug: head-of-ai-vs-ai-consultant
     anchor: "Head of AI vs. AI Consultant: Hire, Outsource, or Both?"
+  - slug: chief-ai-officer
+    anchor: chief AI officer
 externalLinks:
   - label: "What Is a Fractional Chief AI Officer (CAIO)? Role, Cost & When to Hire One"
     url: "https://www.gofractional.com/blog/fractional-chief-ai-officer"
@@ -61,7 +63,7 @@ faqs:
 
 ## The Short Answer
 
-A **fractional chief AI officer** is a senior AI executive who works part-time, typically one to three days a week, on a monthly retainer, owning AI strategy, governance and vendor decisions for several companies at once. It suits organizations that need **someone accountable for AI priorities** but cannot justify a full-time hire. Many fractional arrangements deliver **strategic direction without implementation**; operator-led providers such as No Black Swan (fixed-fee discovery, then a flat monthly fee) also build. Before you sign, ask which of the two you are buying.
+A **fractional [chief AI officer](/articles/chief-ai-officer/)** is a senior AI executive who works part-time, typically one to three days a week, on a monthly retainer, owning AI strategy, governance and vendor decisions for several companies at once. It suits organizations that need **someone accountable for AI priorities** but cannot justify a full-time hire. Many fractional arrangements deliver **strategic direction without implementation**; operator-led providers such as No Black Swan (fixed-fee discovery, then a flat monthly fee) also build. Before you sign, ask which of the two you are buying.
 
 ---
 
