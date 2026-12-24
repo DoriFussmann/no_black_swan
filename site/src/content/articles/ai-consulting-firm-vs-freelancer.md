@@ -4,7 +4,7 @@ h1: "Which AI Consulting Firm, Freelancer, or DIY Path Wins?"
 description: "AI consulting firm, freelancer or DIY: which fits your business? What each is good for, what each leaves undone, and the questions to ask before you choose."
 slug: ai-consulting-firm-vs-freelancer
 date: "2026-11-06"
-updatedDate: "2026-11-19"
+updatedDate: 2026-12-24
 author: dori-fussmann
 category: ai consulting
 pillarKeyword: ai consulting
@@ -84,6 +84,12 @@ For a startup or a growing business, the budget needed to reach a large firm's s
 
 ---
 
+## Service Lines Large AI Consulting Firms Publish
+
+Large consultancies organise their AI work into named practice areas rather than selling a single undifferentiated service. RSM, for example, publishes the following lines on its website: Assurance AI, data and infrastructure services, business tax advisory, family office services, financial consulting, managed services, and management consulting. That list is representative of how mid-market-focused firms structure their offerings: a mix of technical infrastructure, compliance-adjacent work, and operational change, each staffed and priced separately.
+
+Knowing how a firm divides its practice matters when you are scoping a project. A firm whose AI work sits inside a management consulting line will approach an operations problem differently from one whose primary line is data and infrastructure. When you request a proposal, ask which practice area the engagement would sit in, who leads that practice, and whether the work crosses into another line, because cross-practice engagements typically carry higher fees and more coordination overhead.
+
 ## AI Freelancer or AI Consulting Firm: When Each One Makes Sense
 
 A freelancer is the most common first instinct for a founder who wants something done without the overhead of a consultancy. Hire one when the problem is specific and contained: one integration, one workflow, one tool configured and handed over. If you can write a one-paragraph brief with a clear finish line, a freelancer may be exactly right.
@@ -105,6 +111,33 @@ A boutique partner works differently: shorter cycles, direct access to the perso
 Scope differs too. Large engagements are built for breadth across many departments at once. Boutique partners tend to start with one high-value workflow and expand as results justify it. For most scale-ups that is the right order. It produces proof sooner, disrupts less, and costs less while the business works out where AI pays. And at a boutique, the person you met in the first meeting is usually the person doing the build.
 
 ---
+
+## What a Workflow Change Looks Like in Practice: A Step-by-Step Example
+
+Abstract comparisons between firm types become clearer when you trace one operational change from start to finish. The following example is drawn from a logistics and freight context and illustrates the kind of before-and-after a structured implementation produces.
+
+**Before implementation**
+A dispatcher receives a load request. They open a carrier database, manually check availability and historical rates across multiple carriers, negotiate a price by phone or email, and log the result. According to published case study descriptions, matching a load used to take dispatchers 47 minutes on average.
+
+**The implementation steps**
+1. Map the current dispatch workflow and identify where time is lost and where errors enter.
+2. Connect the existing dispatch system to a carrier-ranking model that scores options on price, reliability and availability.
+3. Configure the AI to surface the top five carriers and suggest a price directly inside the dispatch interface, so the dispatcher does not leave the system they already use.
+4. Run parallel testing: dispatchers use both the old method and the new one for a defined period to surface edge cases.
+5. Measure average handling time before and after, and adjust the ranking model on the basis of outcomes.
+
+**After implementation**
+The AI ranks five carriers and suggests a price inside the dispatch system. The dispatcher reviews, adjusts if needed, and confirms. The decision that previously took 47 minutes is reduced to a review task.
+
+The details that make this kind of change stick are the same in most industries: the AI output appears inside the tool the team already uses, the step count for the human goes down rather than up, and someone measures the result and iterates. Those conditions do not follow automatically from deploying a tool. They are the product of the implementation work.
+
+## Scale Firms Have Reported: Quantified Outcomes to Use as a Benchmark
+
+When evaluating any firm, ask for a number that reflects operating scale, not just a project description. The kind of outcome worth asking for is a client count, a volume figure, or a before-and-after measure tied to a named workflow.
+
+One published example from the retail sector: a firm reports that more than 3,000 of its retail partners can now get answers about products and orders around the clock through an AI-assisted system, where previously that would have required staffed support during business hours. That figure—3,000 partners served—is a scale claim, not a satisfaction claim, and it is the kind of number that tells you something about whether the implementation held at volume.
+
+When a firm cannot or will not give you a number of this kind, that is information too. It may mean the implementations are too recent to have produced measurable outcomes, too varied to summarise, or that measurement was not built into the engagement. Any of those is worth probing before you sign.
 
 ## Can We Do It Ourselves, or Do We Need a Consultant?
 
@@ -149,6 +182,19 @@ The engagement runs in stages, each agreed on its own: a free 30-minute consulta
 Whichever route you take, get the scope and the fee in writing, and start smaller than you think you need to. One workflow that runs is worth more than a plan for ten.
 
 ---
+
+### Does the firm publish named client outcomes? A filter to apply to any type
+
+One criterion that cuts across all four options in the table at the top of this article is whether the provider publishes named client case studies with measurable outcomes—a before figure, an after figure, and a client name or sector attached.
+
+| Provider type | Typically publishes named outcomes with measurable results |
+|---|---|
+| Large consulting firm | Varies; large firms often publish sanitised case studies with outcomes expressed as ranges or percentages, client name withheld |
+| Small boutique partner | Varies; smaller firms may have fewer published studies but can often make direct introductions to past clients |
+| Freelancer | Rarely; most freelance engagements do not include outcome measurement as a deliverable |
+| DIY | Not applicable |
+
+The question to put to any firm is not whether they have case studies but whether the case study includes a before measure, an after measure, and a client willing to be named or contacted. The more specific the answer, the more confident you can be that measurement was built into the engagement rather than added retrospectively.
 
 ## Where Things Stand
 <!-- WHERE-THINGS-STAND:START -->
