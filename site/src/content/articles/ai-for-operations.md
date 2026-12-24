@@ -4,7 +4,7 @@ h1: Where AI Actually Pays Off in Operations-Heavy Businesses
 description: "AI pays off fastest where the bottleneck is. A practical guide to AI for operations in businesses with crews, trucks, and constant call volume."
 slug: ai-for-operations
 date: "2026-11-06"
-updatedDate: "2026-11-19"
+updatedDate: 2026-12-24
 author: dori-fussmann
 category: ai for operations
 pillarKeyword: ai for operations
@@ -83,6 +83,16 @@ Consider scheduling. A dispatcher working off a whiteboard or a shared spreadshe
 Consider estimating. In a construction or trades business, pulling together an estimate means finding relevant past jobs, extracting material and labor costs, and assembling a proposal—work that can take hours when done manually. AI can compress that process by pulling historical job data to a template in minutes, leaving the estimator to review, adjust for scope differences, and approve before anything goes to the client. The judgment stays human; the retrieval and assembly becomes automated.
 
 BCG's 2026 analysis of field service operations found that AI drives a 20%–30% lift in productivity when applied to field service workflows. That range reflects the difference between a narrow single-tool deployment and a properly connected implementation—which brings us to what implementation actually requires. This is configuration, connection, and adoption work, not software development. AI in operations management means wiring existing tools and AI models into the workflows your team already uses. The technology is not the hard part. Getting it connected and getting your team to trust it is.
+
+## What Field Research Finds About AI and Operational Productivity
+
+Controlled field studies have begun to put specific numbers on the productivity gains that operations and customer-service teams see when AI is introduced into their daily workflows.
+
+A 2023 NBER Working Paper by Brynjolfsson, Li, and Raymond (Working Paper 31161) studied customer-support agents at a software company who were given access to a generative AI assistant during live chat sessions. Access to the tool increased productivity, measured as issues resolved per hour, by 14% on average. The gains were not evenly distributed: the largest improvements went to newer and lower-skilled agents, who were able to match the output of more experienced colleagues more quickly. Senior agents saw smaller but still positive effects. The finding matters for operations businesses because it suggests AI assistance raises the floor of a team's performance, not just the ceiling.
+
+A separate field experiment published on SSRN examined human agents providing digital chat support at Alibaba, where agents were randomly assigned access to a generative AI assistant. The results showed that generative AI improved both service speed and subjective service quality as measured by customer satisfaction ratings. As in the Brynjolfsson study, the effect was strongest among agents who were newer or less experienced, with the AI effectively transferring the best-practice patterns of top performers to the rest of the team in real time.
+
+Taken together, these two studies point to the same operational implication: AI assistance in customer-facing workflows raises average output and compresses the performance gap between new hires and experienced staff—two outcomes that are directly relevant to any operations business managing a mix of tenure levels across dispatch, call handling, or customer service roles.
 
 ## Where to Start: One Workflow, Not Five
 
