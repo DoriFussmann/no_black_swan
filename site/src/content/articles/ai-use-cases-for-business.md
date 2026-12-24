@@ -4,7 +4,7 @@ h1: How to Find the Right AI Use Cases for Your Business
 description: "Generic AI use case lists won't tell you where to start. Here is a practical method to find, score, and prioritize the right opportunities in your business."
 slug: ai-use-cases-for-business
 date: "2026-11-23"
-updatedDate: "2026-11-23"
+updatedDate: 2026-12-24
 author: dori-fussmann
 category: ai integration
 pillarKeyword: ai integration
@@ -75,6 +75,18 @@ Once you are looking at workflows rather than job titles, common patterns do eme
 **Management and leadership** often struggles with an information-assembly problem: before a decision can be made, someone has to pull together data from multiple systems, format it, and present it. That assembly work is frequently manual and time-consuming. AI-assisted information workflows — structured ways of surfacing the right data at the right time — can return meaningful hours to the people whose judgment is actually scarce.
 
 ---
+
+## What controlled field research shows about AI and worker productivity
+
+Measured outcomes from controlled field studies give a clearer picture of what AI assistance actually produces in business operations than vendor claims or survey data alone.
+
+A peer-reviewed study by Brynjolfsson, Li, and Raymond, published in the Quarterly Journal of Economics in 2025, found that access to AI assistance increases worker productivity — measured as issues resolved per hour — by 15% on average across a large sample of customer-support agents. The same research found that the gains were not evenly distributed: novice and low-skilled workers saw productivity improve by approximately 34%, while the most experienced workers saw smaller gains. This pattern suggests that AI assistance functions in part as a knowledge-transfer mechanism, giving less experienced workers faster access to the kind of guidance that experienced colleagues already carry.
+
+An earlier version of this research, circulated as NBER Working Paper 31161 (Brynjolfsson et al., 2023), reported a 14% average productivity increase on the same issues-resolved-per-hour measure. The consistency between the working paper and the published study strengthens confidence in the direction and rough magnitude of the effect.
+
+A separate large-scale field experiment involving Alibaba customer-service agents, reported in an SSRN working paper from 2024, randomly assigned human agents providing digital chat support to either receive or not receive access to a generative AI assistant. The 34% productivity gain observed for novice and low-skilled workers in that experiment closely mirrors the skill-level finding in the Brynjolfsson et al. research, reinforcing the pattern that the workers who benefit most are those who previously had the least access to accumulated expertise.
+
+Three things are worth noting when applying these findings to a planning exercise. First, all three studies were conducted in customer-support or service-agent contexts with high transaction volume and relatively well-defined tasks — conditions that are favorable to AI assistance. Second, the average figures conceal wide variation by worker skill level, task type, and how well the AI tool was matched to the actual workflow. Third, measured productivity in a controlled study is not the same as bottom-line business impact, which depends on how the recovered capacity is redeployed. These results are useful for calibrating expectations, not for guaranteeing outcomes in a different setting.
 
 ## How to Run an AI Opportunity Assessment Across Your Teams
 
