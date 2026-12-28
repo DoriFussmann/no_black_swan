@@ -141,7 +141,7 @@ If you are running an operation where manual work, disconnected systems or incon
 
 **How long does it take to get a plan?** The timeline is agreed at the outset of the engagement, not discovered during it. No Black Swan scopes and agrees every step before work begins, so the turnaround is established upfront rather than left open.
 
-**What is the difference between an AI automation consultant and an AI automation agency?** An agency typically builds what you specify. An operator-led consultant diagnoses the problem first — and may recommend a process change, a conventional automation, an AI-assisted workflow or no change at all — before anything is built. The accountability model is also different: a named individual versus a rotating team.
+**What is the difference between an AI automation consultant and an [AI automation agency](/articles/ai-automation-agency/)?** An agency typically builds what you specify. An operator-led consultant diagnoses the problem first — and may recommend a process change, a conventional automation, an AI-assisted workflow or no change at all — before anything is built. The accountability model is also different: a named individual versus a rotating team.
 
 **What does No Black Swan actually build?** It implements AI solutions directly into real business operations and integrates them into the way the business works, working alongside the team. The overarching operating architecture — the system that connects tools, agents and workflows — is designed and owned by No Black Swan, using both off-the-shelf and custom-built components as appropriate.
 
